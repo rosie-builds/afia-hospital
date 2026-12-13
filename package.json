@@ -1,0 +1,34 @@
+{
+  "name": "afia-hospital",
+  "productName": "Afia Hospital",
+  "version": "1.0.0",
+  "description": "Afia - hospital management system (bilingual AR/EN, offline SQLite)",
+  "main": "electron/main.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "electron .",
+    "dist:win": "npm run build && electron-builder --win nsis portable --x64 --publish never",
+    "postinstall": "electron-builder install-app-deps",
+    "dev:electron": "AFIA_DEV_URL=http://localhost:5273 electron ."
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "playwright-core": "^1.66.0",
+    "vite": "^5.4.21",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "author": {
+    "name": "Mohamed",
+    "email": "hello@mohamednitro.dev"
+  }
+}

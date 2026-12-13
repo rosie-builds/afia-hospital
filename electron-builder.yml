@@ -1,0 +1,30 @@
+appId: com.afia.hospital
+productName: Afia Hospital
+copyright: Afia HMS
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+  - "!**/*.map"
+asar: true
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  artifactName: Afia-Hospital-Setup-${version}-x64.exe
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  shortcutName: Afia Hospital
+portable:
+  artifactName: Afia-Hospital-Portable-${version}-x64.exe

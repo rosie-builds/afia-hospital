@@ -90,3 +90,32 @@ Afia is an offline hospital management desktop app: live dashboard, 8 wards / 82
 | ![Emergency](docs/screenshots/05-emergency.png) | ![Nursing](docs/screenshots/07-nursing.png) |
 | ![Billing](docs/screenshots/08-billing.png) | ![Reports](docs/screenshots/12-reports.png) |
 | ![Rota](docs/screenshots/11-rota.png) | ![English UI](docs/screenshots/14-dashboard-english.png) |
+
+
+## لقطات مختارة | Screenshots
+
+الصور التالية مأخوذة من بيانات تجريبية.
+
+![لوحة التحكم](screenshots/01-dashboard.png)
+*لوحة المستشفى ومؤشرات التشغيل.*
+
+![لوحة الأسرّة](screenshots/02-bed-board.png)
+*حالة الأسرّة والأقسام.*
+
+![عرض الإشغال](screenshots/03-occupancy-wall.png)
+*عرض إشغال الأسرّة.*
+
+![الطوارئ](screenshots/05-emergency.png)
+*طابور الطوارئ وحالات الفرز.*
+
+![التمريض](screenshots/07-nursing.png)
+*مهام التمريض ومتابعة الأوامر.*
+
+![الفواتير](screenshots/08-billing.png)
+*الفواتير والتحصيل.*
+
+![التقارير](screenshots/12-reports.png)
+*تقارير المستشفى.*
+
+![لوحة التحكم بالإنجليزية](screenshots/14-dashboard-english.png)
+*لوحة التحكم باللغة الإنجليزية.*
